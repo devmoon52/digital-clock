@@ -1,0 +1,297 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: rgb(22, 22, 22);
+}
+
+main {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+main .container {
+    background-color: #24242463;
+    color: white;
+    height: 140px;
+    width: 350px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    box-shadow: inset 2px 2px 10px 10px #000000d5,
+    inset -2px -2px 10px 10px #ffffff31, 0px 0px 20px 20px #00000025;
+  }
+  
+  main .container #clock {
+    font-size: 70px;
+    width: 75%;
+    display: flex;
+    justify-content: center;
+}
+
+main .container .amPM {
+    font-size: 20px;
+    align-self: flex-end;
+    transform: translateY(-130%);
+    margin-left: 5px;
+}
+
+
+main header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px 0px;
+  height: 30px;
+  width: 350px;
+}
+
+main header nav a {
+  color: white;
+  text-decoration: none;
+  background-color: #24242463;
+  padding: 10px 15px;
+  border-radius: 5px;
+  box-shadow: inset 1px 1px 5px 5px #000000d5,
+    inset -1px -1px 5px 5px #ffffff31, 0px 0px 10px 10px #00000025;
+    transition: 0.3s;
+  font-weight: 600;
+}
+
+main header nav a:hover {
+  scale: 1.15;
+  box-shadow: inset -1px -1px 5px 5px #000000d5,
+    inset 1px 1px 5px 5px #ffffff31, 0px 0px 10px 10px #00000025;
+}
+
+/* SET TIMER  */
+
+.timerContainer {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.timerContainer header h1 {
+  color: white;
+  margin: 30px 0px;
+  font-size: 40px;
+}
+
+.timerContainer .getTime {
+  display: flex;
+  column-gap: 20px;
+}
+
+.timerContainer .getTime .capsule {
+  height: 60px;
+  width: 190px;
+  display: flex;
+  align-items: center;
+  border-radius: 7px;
+  background-color: #1b1b1b;
+  box-shadow: inset 1px 1px 10px 5px #000000d5,
+              inset -1px -1px 10px 5px #6d6d6dd2,
+              0px 0px 10px 10px #00000025;
+}
+
+.timerContainer .getTime .capsule input {
+  background: transparent;
+  border: 1px solid #3a3a3a;
+  background-color: #181818ad;
+  color: white;
+  outline: none;
+  height: 60%;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  border-radius: 4px;
+  margin-left: 20px;
+  font-size: 17px;
+  padding: 0px 10px;
+}
+
+.timerContainer .getTime .capsule label {
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  margin-left: 10px;
+}
+
+.timerContainer .countDown {
+  font-size: 40px;
+  margin: 30px 0px;
+  width: 200px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  outline: 10px solid rgb(37, 37, 37);
+  background-color: rgb(63, 63, 63);
+  box-shadow: inset 1px 1px 1px 1px #777777;
+}
+
+.timerContainer #set {
+  color: white;
+  border: none;
+  padding: 8px 24px;
+  background-color: #1d1d1d;
+  font-size: 17px;
+  border-radius: 7px;
+  font-weight: 600;
+  box-shadow: inset 1px 1px 5px 5px #000000c7,
+              inset -1px -1px 10px 5px #4d4d4de1,
+              0px 0px 10px 7px rgba(0, 0, 0, 0.185);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.timerContainer #set:hover {
+  scale: 1.15;
+  box-shadow: inset -1px -1px 5px 5px #000000c7,
+              inset 1px 1px 10px 5px #4d4d4de1,
+              0px 0px 10px 7px rgba(0, 0, 0, 0.185);
+}
+
+.timerContainer #set:active {
+  scale: 1.1;
+}
+
+.timerContainer .timesUp {
+  color: white;
+  margin: 20px 0px;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+/* Stopwatch */
+
+.stopWcontainer {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.stopWcontainer header h1 {
+  color: white;
+  font-size: 40px;
+}
+
+.stopWcontainer .timeDisplay {
+  background-color: #242424;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 10px;
+  color: white;
+  width: 300px;
+  height: 100px;
+  border-radius: 10px;
+  box-shadow: -2px -2px 1px 0px #3f3f3f,
+              inset -2px -2px 1px 0px rgb(14, 14, 14);
+  margin: 30px 0px;
+  position: relative;
+  overflow: hidden;
+}
+
+.stopWcontainer .timeDisplay::after {
+  content: '';
+  height: 125%;
+  width: 10%;
+  position: absolute;
+  background-color: #ffffffc4;
+  opacity: 0.1;
+  rotate: 25deg;
+  transform: translate(-250%, 28%);
+}
+
+.stopWcontainer .timeDisplay .mainTime {
+  font-size: 50px;
+}
+
+.stopWcontainer .timeDisplay .miniTime {
+  transform: translateY(50%);
+}
+
+.stopWcontainer .btns {
+  display: flex;
+  gap: 25px;
+}
+
+.stopWcontainer .btns button {
+  padding: 8px 21px;
+  font-size: 17px;
+  font-weight: 600;
+  background-color: #242424;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  box-shadow: inset 1px 1px 5px 5px #000000d3,
+              inset -1px -1px 5px 5px #555555,
+              0px 0px 10px 10px #0000002a;
+  transition: 0.3s;
+}
+
+.stopWcontainer .btns button:hover {
+  scale: 1.1;
+  box-shadow: inset -1px -1px 5px 5px #000000d3,
+              inset 1px 1px 5px 5px #555555,
+              0px 0px 10px 10px #0000002a;
+}
+
+/* Date */
+
+.dateContainer {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.dateContainer header h1 {
+  color: white;
+  font-size: 40px;
+  margin: 20px 0px;
+}
+
+.dateContainer .dateNow {
+  margin: 20px 0px;
+  background-color: #313131b2;
+  height: 100px;
+  width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 13px;
+  box-shadow: inset -4px -4px 10px 4px #363636,
+              inset 2px 2px 7px 12px #0000006e,
+              0px 0px 20px 20px #0000004d;
+}
+
+.dateContainer .dateNow span {
+  color: white;
+  font-size: 40px;
+  font-weight: 600;
+}

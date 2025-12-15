@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Timer || Digital Watch</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div class="timerContainer">
+      <header>
+        <h1>SET TIMER ⏱</h1>
+      </header>
+      <div class="getTime">
+        <div class="capsule">
+          <input type="number" name="inputNUmber" id="inputHour" max="12" min="0" />
+          <label for="inputHour">HH</label>
+        </div>
+        <div class="capsule">
+          <input type="number" name="inputNUmber" id="inputMins" max="60" min="0"/>
+          <label for="inputHour">MM</label>
+        </div>
+        <div class="capsule">
+          <input type="number" name="inputNUmber" id="inputSecs" max="60" min="0" />
+          <label for="inputHour">SS</label>
+        </div>
+      </div>
+      <div class="countDown"></div>
+      <button id="set">SET</button>
+      <div class="timesUp">Times Up !</div>
+    </div>
+
+    <script src="../JS File/timer.js"></script>
+  </body>
+</html>
